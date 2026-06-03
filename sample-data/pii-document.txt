@@ -1,0 +1,22 @@
+CUSTOMER ONBOARDING RECORD — INTERNAL CONFIDENTIAL
+
+Customer Information:
+Name: John Smith
+Email: john.smith@example.com
+Phone: 704-555-0123
+Date of Birth: 01/15/1985
+SSN: 123-45-6789
+
+Address:
+1234 Main Street
+Charlotte, NC 28202
+
+Account Details:
+Account Type: Checking
+Primary Card: 4532-1234-5678-9012
+Expiry: 12/26
+
+Emergency Contact:
+Name: Jane Smith
+Phone: 704-555-0456
+Email: jane.smith@example.com
